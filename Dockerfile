@@ -1,4 +1,4 @@
-FROM golang:1.27.4-alpine AS build
+FROM golang:1.27.5-alpine AS build
 
 # renovate: datasource=github-releases depName=rclone packageName=rclone/rclone
 ARG RCLONE_VERSION="1.76.0"
