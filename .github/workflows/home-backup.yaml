@@ -16,4 +16,5 @@ jobs:
       image_name: home-backup
       context: .
       platforms: linux/amd64, linux/arm64
+      runs_on: home-ubuntu-horizon
     secrets: inherit
